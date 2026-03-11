@@ -1,0 +1,378 @@
+/* RestaurantsList.css - صفحة قائمة المطاعم */
+
+.restaurants-list-page {
+  min-height: 100vh;
+  background: #0b0c10;
+  color: #fff;
+  padding-top: 100px;
+  padding-bottom: 3rem;
+}
+
+.page-header {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 8vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.add-restaurant-btn {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.add-restaurant-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 87, 34, 0.4);
+}
+
+/* Form إضافة مطعم */
+.add-restaurant-form {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: #16181f;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 184, 71, 0.2);
+}
+
+.add-restaurant-form h2 {
+  margin-bottom: 1.5rem;
+  color: #ffb347;
+}
+
+.form-error {
+  background: #f44336;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  color: #ffb347;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 184, 71, 0.3);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #ffb347;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-actions {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 87, 34, 0.4);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* قائمة المطاعم */
+.restaurants-list {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 8vw;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.restaurant-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  background: #16181f;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+}
+
+.restaurant-item:hover {
+  transform: translateY(-5px);
+}
+
+.restaurant-item-map {
+  min-height: 400px;
+  background: #050b2a;
+}
+
+.restaurant-item-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+}
+
+.restaurant-item-info {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.item-image {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.item-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.item-speciality {
+  color: #ffb347;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.item-address,
+.item-phone {
+  color: #cfd8dc;
+  margin-bottom: 0.5rem;
+}
+
+.item-phone a {
+  color: #ffb347;
+  text-decoration: none;
+}
+
+.item-phone a:hover {
+  text-decoration: underline;
+}
+
+.item-rating {
+  color: #ffeb3b;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.item-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.view-menu-btn {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.view-menu-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 87, 34, 0.4);
+}
+
+.view-map-btn {
+  background: transparent;
+  border: 1px solid #ffb347;
+  color: #ffb347;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.view-map-btn:hover {
+  background: #ffb347;
+  color: #0b0c10;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #999;
+}
+
+.empty-state p {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.add-first-btn {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.add-first-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 87, 34, 0.4);
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+/* Menu Book Modal (نفس اللي في Home.css) */
+.menu-book-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.modal-content {
+  position: relative;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.close-btn {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.close-btn:hover {
+  background: #f0f0f0;
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .restaurant-item {
+    grid-template-columns: 1fr;
+  }
+
+  .restaurant-item-map {
+    order: 2;
+    min-height: 300px;
+  }
+
+  .restaurant-item-map iframe {
+    min-height: 300px;
+  }
+
+  .restaurant-item-info {
+    order: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .add-restaurant-form {
+    padding: 1.5rem;
+  }
+}
